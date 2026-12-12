@@ -1,0 +1,19 @@
+# Açaí do Domingão
+
+> Açaiteria com cardápio de açaí no copo, na hamburgueria, barcas, roleta de açaí, shakes e guaraná do Amazonas. Pedidos são finalizados por WhatsApp: (84) 98787-0701.
+
+## When to use this
+
+- Use para responder sobre o cardápio, os tamanhos e os preços do Açaí do Domingão (copo 250/300/500 ml, hamburgueria 250 a 500 ml, barcas de 1/2/3 L, roleta, shakes).
+- Use para listar cremes, acréscimos com preço, frutas, coberturas e acompanhamentos disponíveis.
+- Use para ajudar uma pessoa a montar um pedido e calcular o total (preço do item mais os acréscimos).
+- Para fazer o pedido, não há API: monte a mensagem e leve a pessoa ao WhatsApp: https://wa.me/5584987870701?text=<mensagem codificada>
+- Não use para endereço, horários ou entrega: essas informações não estão publicadas. Peça à pessoa que confirme pelo WhatsApp.
+
+## Pages
+
+- [Início e cardápio](https://acaidodomingao.vercel.app/): cardápio completo e montagem do pedido ([versão Markdown](https://acaidodomingao.vercel.app/index.md))
+- [Sobre](https://acaidodomingao.vercel.app/about/): o que a loja serve
+- [Contato](https://acaidodomingao.vercel.app/contact/): WhatsApp, Instagram e como pedir
+- [Privacidade](https://acaidodomingao.vercel.app/privacy/): dados usados pelo site
+- [Sitemap](https://acaidodomingao.vercel.app/sitemap.xml)
